@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "UserManagement.Server\\UserManagement.Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "usermanagement.client\\usermanagement.client.esproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|c:\\users\\prateek kumar\\source\\repos\\usermanagement\\usermanagement.server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|solutionrelative:usermanagement.server\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|c:\\users\\prateek kumar\\source\\repos\\usermanagement\\usermanagement.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|solutionrelative:usermanagement.server\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|c:\\users\\prateek kumar\\source\\repos\\usermanagement\\usermanagement.server\\controllers\\flightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|solutionrelative:usermanagement.server\\controllers\\flightcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|c:\\users\\prateek kumar\\source\\repos\\usermanagement\\usermanagement.server\\models\\getseatmapdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE104C6-CDE0-4FC7-92D0-60C1C4834453}|UserManagement.Server\\UserManagement.Server.csproj|solutionrelative:usermanagement.server\\models\\getseatmapdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "FlightController.cs",
+              "DocumentMoniker": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Controllers\\FlightController.cs",
+              "RelativeDocumentMoniker": "UserManagement.Server\\Controllers\\FlightController.cs",
+              "ToolTip": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Controllers\\FlightController.cs",
+              "RelativeToolTip": "UserManagement.Server\\Controllers\\FlightController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T11:25:21.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GetSeatMapDetails.cs",
+              "DocumentMoniker": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Models\\GetSeatMapDetails.cs",
+              "RelativeDocumentMoniker": "UserManagement.Server\\Models\\GetSeatMapDetails.cs",
+              "ToolTip": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Models\\GetSeatMapDetails.cs",
+              "RelativeToolTip": "UserManagement.Server\\Models\\GetSeatMapDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T15:28:35.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Models\\User.cs",
+              "RelativeDocumentMoniker": "UserManagement.Server\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Models\\User.cs",
+              "RelativeToolTip": "UserManagement.Server\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T15:27:19.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserManagement.Server\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\Prateek Kumar\\source\\repos\\UserManagement\\UserManagement.Server\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserManagement.Server\\Controllers\\UserController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwFwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-24T15:27:13.274Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
